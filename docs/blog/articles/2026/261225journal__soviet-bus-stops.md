@@ -71,3 +71,4 @@ slug: soviet-bus-stops
 - [The Wonder Of Soviet Bus Stops | Flashbak](https://flashbak.com/the-wonder-of-soviet-bus-stops-470116)：照片很多
 - [Photographer Shines Light on Overlooked Soviet Architectural Wonders | The Moscow Times](https://www.themoscowtimes.com/2015/10/15/photographer-shines-light-on-overlooked-soviet-architectural-wonders-a50297)
 - [Christopher Herwig - Wikipedia](https://en.wikipedia.org/wiki/Christopher_Herwig)
+- [【蘇聯鐵幕下的公路探險：用20年找尋那些「會飛」的巴士站】 | Facebook](https://www.facebook.com/share/p/1FaBVyPNuP)
